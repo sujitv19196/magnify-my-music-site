@@ -1,6 +1,9 @@
 ---
-title: Magnify My Music – Privacy Policy
+layout: default
+title: Privacy Policy
+description: Magnify My Music doesn’t collect, store, or share any personal data.
 ---
+<div class="wrap narrow prose" markdown="1">
 
 # Privacy Policy
 
@@ -18,3 +21,5 @@ Magnify My Music does not collect, store or share any personal data.
 ## Contact
 
 Questions about this policy: [sujit5817@gmail.com](mailto:sujit5817@gmail.com)
+
+</div>

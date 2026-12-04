@@ -1,0 +1,7 @@
+title: Magnify My Music
+description: A sheet music reader for musicians with low vision. Every row of music in one line, magnified as large as you need, with repeats and jumps followed for you.
+app_store_id: "6841789148"
+app_store_url: https://apps.apple.com/app/id6841789148
+support_email: sujit5817@gmail.com
+exclude:
+  - README.md
