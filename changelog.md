@@ -19,9 +19,9 @@ The first release.
 
 - **Read at any size.** Every row of music is shown one after another in a single line, magnified as large as you need. Your size is remembered for each piece.
 - **Repeats and jumps followed for you.** Repeat signs, first and second endings, D.C., D.S., To Coda, and Fine. When you reach a repeat sign, the passage you repeat comes next in the line.
-- **Pages read on your device.** Each page is scanned in seconds for its rows, repeats, and jumps. Check the result and fix anything with a tap.
+- **Pages read by machine learning.** On-device models find each page’s rows, repeats, and jumps in seconds. Check the result and fix anything with a tap.
 - **Add music any way.** Scan with the camera, or import photos and PDFs.
-- **Hands-free page turns.** A Bluetooth page-turner pedal moves the music along. Choose how far each press moves it, and which keys your pedal sends.
+- **Hands-free page turns.** A Bluetooth page-turner pedal moves the music along. Choose how far each press moves it.
 - **Write on your music.** Apple Pencil or your finger. Your notes stay with each row, including when a repeat brings it back.
 - **Private by design.** No account, no ads, and no tracking.
 
