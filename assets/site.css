@@ -76,6 +76,9 @@ kbd {
 .site-footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; color: var(--ink-soft); font-size: 1rem; }
 .site-footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .site-footer p { margin: 0; }
+.site-footer .more { margin-top: 0.35rem; }
+.site-footer .more a { color: var(--accent); text-decoration: none; font-weight: 550; }
+.site-footer .more a:hover { text-decoration: underline; }
 .site-footer a { color: var(--ink-soft); }
 
 /* Hero */
