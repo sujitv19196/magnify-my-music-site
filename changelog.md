@@ -15,10 +15,8 @@ Every release of Magnify My Music, newest first. [Get the latest version on the 
 
 <p class="release-date"><time datetime="2026-12-19">December 19, 2026</time></p>
 
-Smoother reading with a foot pedal.
-
-- **Your pedal keeps working.** A page-turner pedal now keeps moving the music after you tap or swipe it. Before, a touch on the music could stop the pedal until you reopened the piece.
-- **The music stays the same size.** Tapping the music to show or hide the toolbar no longer makes it grow or shrink.
+- Fixed the foot pedal stopping after you tap or swipe the music.
+- Fixed the music changing size when you show or hide the toolbar.
 
 </article>
 
